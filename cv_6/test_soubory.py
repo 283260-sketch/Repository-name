@@ -1,0 +1,4 @@
+from circles_stats import radius_sum
+
+def test_radius_sum():
+    assert radius_sum(2, 3) == 5
